@@ -1,6 +1,6 @@
 # Hi, I’m Hesham Anis 👋
 
-**Computer Science student, learning Solidity smart contract development.**
+**Computer Science graduated, learning Solidity smart contract development.**
 
 I’m studying a Solidity course and writing the code by hand to practice each lesson. This profile documents my learning journey.
 
