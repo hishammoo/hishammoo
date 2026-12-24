@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I’m Hesham Anis 👋
 
-<!--
-**hishammoo/hishammoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science student, learning Solidity smart contract development.**
 
-Here are some ideas to get you started:
+I’m studying a Solidity course and writing the code by hand to practice each lesson. This profile documents my learning journey.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I use
+- Solidity
+- Remix IDE
+- OpenZeppelin (in some lessons)
+
+## What you’ll find here
+Simple practice contracts, each with a short note on the lesson it applies, what it does and how it works.
+
+> ⚠️ This is learning code. It has not been audited, so please don’t use it with real funds.
+
+## Projects
+[Solidity Learning Journey](https://github.com/hishammoo/solidity-learning-journey)
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/hesham-anis-692b71297)
